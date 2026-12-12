@@ -61,14 +61,10 @@ warnings.filterwarnings("ignore", message=r".*default value of `algorithm`.*")
 
 # sample name (= scan file name without .stl): (S_x, S_y, S_z)
 SAMPLES = {
-    "SCM_low_2":     (0.93, 0.95, 0.84),
     "MLV_1":         (0.90, 0.91, 0.85),
-    "MMV_1":         (0.90, 0.91, 0.88),
-    "SA_1":          (0.92, 0.92, 0.86),
-    "SA_MHPC_1-1_2": (0.88, 0.92, 0.76),
 }
 
-SAMPLE_NAME = "SCM_low_2"          # or "ALL"
+SAMPLE_NAME = "MLV_1"          # or "ALL"
 if len(sys.argv) > 1:
     SAMPLE_NAME = sys.argv[1]
 
