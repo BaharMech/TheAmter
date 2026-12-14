@@ -31,7 +31,6 @@ Scaling factors used for each sample (S = 1 − directional shrinkage):
 
 | Sample | S_x | S_y | S_z |
 |---|---|---|---|
-| SCM_low_2 | 0.93 | 0.95 | 0.84 |
 | MLV_1 | 0.90 | 0.91 | 0.85 |
 
 
