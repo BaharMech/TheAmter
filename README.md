@@ -25,9 +25,10 @@ deviation on five walls (front, back, left, right, top).
 |---|---|
 | `TheAmter.py` | analysis script |
 | `main.stl` | reference CAD (unscaled) |
-| `MLV_1.stl` | 3D scans of example specimen |
+| `MLV_1.stl` | 3D scan of a representative specimen |
 
-Scaling factors used for each sample (S = 1 − directional shrinkage):
+Scaling factors used for the representative specimen
+(S = 1 − directional shrinkage):
 
 | Sample | S_x | S_y | S_z |
 |---|---|---|---|
@@ -38,17 +39,13 @@ Scaling factors used for each sample (S = 1 − directional shrinkage):
 
 Python 3.9–3.11 is recommended (Open3D wheels).
 
-```
-pip install -r requirements.txt
-```
 
 ## Usage
 
 Run from the repository folder:
 
 ```
-python TheAmter.py SCM_low_2     # one sample
-python TheAmter.py ALL           # all samples
+python TheAmter.py ALL           
 ```
 
 To add a sample, put `<name>.stl` next to the script and add
