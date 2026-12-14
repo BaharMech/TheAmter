@@ -69,6 +69,4 @@ If you use this code, please cite:
 
 > [authors], [title], [journal], [year]. DOI: [doi]
 
-## License
 
-Code: MIT (see `LICENSE`).
