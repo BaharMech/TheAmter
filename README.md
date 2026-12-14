@@ -33,9 +33,7 @@ Scaling factors used for each sample (S = 1 − directional shrinkage):
 |---|---|---|---|
 | SCM_low_2 | 0.93 | 0.95 | 0.84 |
 | MLV_1 | 0.90 | 0.91 | 0.85 |
-| MMV_1 | 0.90 | 0.91 | 0.88 |
-| SA_1 | 0.92 | 0.92 | 0.86 |
-| SA_MHPC_1-1_2 | 0.88 | 0.92 | 0.76 |
+
 
 ## Installation
 
