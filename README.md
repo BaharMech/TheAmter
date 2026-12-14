@@ -25,7 +25,7 @@ deviation on five walls (front, back, left, right, top).
 |---|---|
 | `TheAmter.py` | analysis script |
 | `main.stl` | reference CAD (unscaled) |
-| `SCM_low_2.stl`, `MLV_1.stl`, `MMV_1.stl`, `SA_1.stl`, `SA_MHPC_1-1_2.stl` | 3D scans of five example specimens |
+| `MLV_1.stl` | 3D scans of example specimen |
 
 Scaling factors used for each sample (S = 1 − directional shrinkage):
 
